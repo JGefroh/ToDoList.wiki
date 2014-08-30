@@ -15,6 +15,22 @@
     - $apply can be used as a gateway/bridge between the two.
 * Read out of scope using $watch.
 * Write to scope using [$parse](https://docs.angularjs.org/api/ng/service/$parse).
+* Making reusable components via directives:
+    - Find and pull out common HTML code into own file.
+    - Create a directive and point it to the HTML file via templateURL parameter.
+    - Don't let your directives clobber other variables in the scope by restricting scope as necessary.
+        - scope: false = no individual scope
+        - scope: true = access to parent scope, but can set variables within own scope.
+        - scope: {} = isolated scope, no access to outside except through parameters.
+            - @ (Straight up string 'interpolation')
+            - = (Modifiable attribute)
+    - Nesting directives clobbers content.
+    - If you want to avoid clobbering, use transclude: true.
+    - Provide a location in the template for the transcluded content to reside via [ngTransclude](https://docs.angularjs.org/api/ng/directive/ngTransclude).
+    - This will save whatever content is already in there.
+    - Transcluded scope is not an isolate - its scope is the parent scope.
+    - The scope of the directive can be a sibling scope.
+    
 * Observations:
     - Application only has JS imports for categories/types (eg. directives, controllers, filters). Is it because the application is simple, or is this the actual way of importing things?
     - 'use strict' is the first line of the JS files. What is this for?
