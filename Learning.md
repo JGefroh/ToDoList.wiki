@@ -4,3 +4,5 @@
 * link function creates all the bindings.
 * [Content flash](http://en.wikipedia.org/wiki/Flash_of_unstyled_content) can be avoided by using [ngCloak](https://docs.angularjs.org/api/ng/directive/ngCloak).
 * There's an auto-translation between camel case in JS and HTML dash-separator (camelCase vs camel-case). HTML is case insensitive.
+* compile function doesn't have access to the scope, whereas link does function.
+* compile function gets executed once, whereas link function gets executed for every 'instance'.
