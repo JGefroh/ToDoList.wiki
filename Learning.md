@@ -6,4 +6,4 @@
 * There's an auto-translation between camel case in JS and HTML dash-separator (camelCase vs camel-case). HTML is case insensitive.
 * compile function doesn't have access to the scope, whereas link does function.
 * compile function gets executed once, whereas link function gets executed for every instance of a template.
-* compile function modifies template, link function does work of binding.
+* compile function modifies template, link function does work of binding instance and template.
