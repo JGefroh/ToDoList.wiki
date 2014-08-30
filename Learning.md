@@ -13,6 +13,8 @@
 * Point of a directive is to be the glue between the DOM and the scope.
 * Events that occur in non-angular world do not propogate to the angular world.
     - $apply can be used as a gateway/bridge between the two.
+* Read out of scope using $watch.
+* Write to scope using $parse.
 * Observations:
     - Application only has JS imports for categories/types (eg. directives, controllers, filters). Is it because the application is simple, or is this the actual way of importing things?
     - 'use strict' is the first line of the JS files. What is this for?
