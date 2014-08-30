@@ -8,3 +8,4 @@
 * compile function gets executed once, whereas link function gets executed for every instance of a template.
 * compile function modifies template, link function does work of binding instance and template.
 * compile and link functions are remarkably similar until used in a repeater.
+* Unless you are modifying a template, use compile. Otherwise, use link.
