@@ -3,3 +3,4 @@
 * [$compile](https://docs.angularjs.org/api/ng/service/$compile) service traverses DOM, looks for all directives, and calls their compile function.
 * link function creates all the bindings.
 * [Content flash](http://en.wikipedia.org/wiki/Flash_of_unstyled_content) can be avoided by using [ngCloak](https://docs.angularjs.org/api/ng/directive/ngCloak).
+* There's an auto-translation between camel case in JS and HTML dash-separator (camelCase vs camel-case). HTML is case insensitive.
