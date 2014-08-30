@@ -1,3 +1,4 @@
 [Writing Directives](https://www.youtube.com/watch?v=WqmeI5fZcho&list=TLbqzcAlPrQrOUW9aKuBq8NHsNIK2xz1-6)
 * If you're writing more than one $injector per application, you're doing it wrong.
 * $compile service traverses DOM, looks for all directives, and calls their compile function.
+* link function creates all the bindings.
