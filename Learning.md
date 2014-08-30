@@ -2,3 +2,4 @@
 * If you're writing more than one $injector per application, you're doing it wrong.
 * $compile service traverses DOM, looks for all directives, and calls their compile function.
 * link function creates all the bindings.
+* [Content flash](http://en.wikipedia.org/wiki/Flash_of_unstyled_content) can be avoided by using ngCloak.
