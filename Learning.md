@@ -5,8 +5,9 @@
 * [Content flash](http://en.wikipedia.org/wiki/Flash_of_unstyled_content) can be avoided by using [ngCloak](https://docs.angularjs.org/api/ng/directive/ngCloak).
 * There's an auto-translation between camel case in JS and HTML dash-separator (camelCase vs camel-case). HTML is case insensitive.
 * compile vs link
-    - compile function doesn't have access to the scope, whereas link does function.
+    - compile function doesn't have access to the scope, whereas link function does.
     - compile function gets executed once, whereas link function gets executed for every instance of a template.
     - compile function modifies template, link function does work of binding instance and template.
     - compile and link functions are remarkably similar until used in a repeater.
-    - Unless you are modifying a template, use compile. Otherwise, use link.
+    - Use compile if modifying a template. Otherwise, use link.
+* Point of a directive is to be the glue between the DOM and the scope.
