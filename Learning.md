@@ -11,3 +11,6 @@
     - compile and link functions are remarkably similar until used in a repeater.
     - Use compile if modifying a template. Otherwise, use link.
 * Point of a directive is to be the glue between the DOM and the scope.
+* Observations:
+    - Application only has JS imports for categories/types (eg. directives, controllers, filters). is it because the application is simple, or is this the actual way of importing things?
+    - 'use strict' is the first line of the JS files. What is this for?
