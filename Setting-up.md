@@ -1,6 +1,6 @@
-**Built using:  **
-TomEE Plus 1.7.1  
-Eclipse Kepler (Java EE Edition) [Later versions may require you to disable CDI facet].  
+**Built using:  **  
+TomEE Plus 1.7.1    
+Eclipse Kepler (Java EE Edition) [Later versions may require you to disable CDI facet].   
 
 **Development setup:**  
 Local TomEE+ running through Eclipse IDE.  
